@@ -1,0 +1,325 @@
+%% ---------------------------------------------------------------------------
+%% Clément S. Bellet - detailed CV (source of assets/cv/detailed_resume.pdf)
+%%
+%% Compile (twice, for page numbers):  pdflatex detailed_resume.tex
+%%
+%% Keep in sync with the website:
+%%   Published Work / Working Papers  <->  publications.html
+%%   Positions, Education, Editorial  <->  cv.html
+%%   Media, Op-Eds                    <->  media.html
+%% Working papers: title, co-authors and links only (no status notes).
+%% This file sits in a public repository: do not leave private notes in it.
+%% ---------------------------------------------------------------------------
+\documentclass[10pt,a4paper,sans]{moderncv}
+\moderncvstyle[nosymbols]{classic} % no icons, so fontawesome5 is not needed
+\moderncvcolor{black}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.75]{geometry}
+\setlength{\hintscolumnwidth}{63pt}
+\usepackage{enumitem}
+\usepackage{needspace}
+
+\name{Clément}{S. Bellet}
+\AtBeginDocument{\hypersetup{
+  pdftitle={Clément S. Bellet - Curriculum Vitae},
+  pdfauthor={Clément S. Bellet},
+  pdfsubject={Curriculum Vitae},
+  pdfkeywords={Clément S. Bellet, curriculum vitae}}}
+
+%% ---- Style ----------------------------------------------------------------
+\renewcommand*{\sectionfont}{\fontsize{14}{16}\mdseries\upshape}
+\renewcommand*{\subsectionfont}{\fontsize{12}{14}\mdseries\upshape}
+\definecolor{linkblue}{rgb}{0,0,1}
+
+%% ---- Commands -------------------------------------------------------------
+% \weblink{url}{text}: visible (blue) link.  In URLs, write \% and \#.
+\newcommand*{\weblink}[2]{\href{#1}{\textcolor{linkblue}{#2}}}
+% Keep headings with the text that follows them
+\let\cvsection\section
+\renewcommand*{\section}[1]{\needspace{6\baselineskip}\cvsection{#1}}
+% Underlined sub-heading
+\newcommand*{\subhead}[1]{\needspace{4\baselineskip}\vspace{5pt}\subsection{\underline{\smash{#1}\rule[-3pt]{0pt}{0pt}}}}
+% \job{years}{institution}{place}{details}
+\newcommand{\job}[4]{\cvitem[1.1ex]{#1}{\textbf{#2}, #3\newline #4}}
+% \course{years}{title}{details}
+\newcommand{\course}[3]{\cvitem[.6ex]{#1}{\textbf{#2}, #3}}
+% Bulleted lists (cvlist, with sublist inside) and numbered paper lists
+\newlist{cvlist}{itemize}{1}
+\setlist[cvlist]{label=--,leftmargin=11pt,labelsep=5pt,itemsep=3pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newlist{sublist}{itemize}{1}
+\setlist[sublist]{label=-,leftmargin=11pt,labelsep=5pt,itemsep=0pt,topsep=0pt,parsep=0pt,partopsep=0pt}
+\newlist{papers}{enumerate}{1}
+\setlist[papers]{label=\arabic*.,leftmargin=14pt,labelsep=6pt,itemsep=6pt,topsep=3pt,parsep=0pt,partopsep=0pt}
+
+\begin{document}
+
+%% ---- Header ---------------------------------------------------------------
+\begin{center}
+  {\fontsize{14}{16}\itshape Clément S. Bellet}\\[-2pt] ---
+\end{center}
+\vspace{-2pt}
+\hspace*{11pt}%
+\begin{minipage}[t]{0.63\textwidth}
+  Erasmus University Rotterdam - School of Economics\\
+  Burgemeester Oudlaan 50, Room E2-08\\
+  3062 PA Rotterdam\\
+  The Netherlands
+\end{minipage}%
+\begin{minipage}[t]{0.33\textwidth}
+  \weblink{https://csbellet.github.io/}{Personal Website}\\
+  \weblink{https://scholar.google.fr/citations?user=FyL0qRMAAAAJ&hl=fr}{Google Scholar} -
+  \weblink{https://orcid.org/0000-0002-8243-5969}{ORCID}\\
+  Mobile: +33 (0)6 77 99 25 38\\
+  \href{mailto:bellet@ese.eur.nl}{bellet@ese.eur.nl}
+\end{minipage}
+\vspace{14pt}
+
+%% ---------------------------------------------------------------------------
+\section{Research Agenda}
+My work bridges behavioral economics and marketing research. I use causal inference methods, large-scale data, and field and online experiments to study questions at the intersection of business and society. My research focuses on three key areas:
+\begin{sublist}
+  \item \textbf{Gender and Consumer Markets:} I analyze how gender dynamics in advertising, consumer stereotypes, and market segmentation influence consumer behavior and firm strategies.
+  \item \textbf{Customer and Worker Emotions:} I study how customer and worker emotions affect customer--employee interactions, customer satisfaction, and firm performance.
+  \item \textbf{Consumption and Inequality:} I examine how economic inequality shapes consumer needs, status signaling, and demand in luxury and mass markets.
+\end{sublist}
+
+%% ---------------------------------------------------------------------------
+\section{Current Position}
+\job{2026-present}{Erasmus University Rotterdam}{Rotterdam}{Associate Professor (with Tenure), Erasmus School of Economics\newline
+  Research Fellow, Tinbergen Institute\newline
+  Associate Member, Erasmus Research Institute of Management (ERIM)}
+
+\section{Past and Visiting Positions}
+\job{2019-2025}{Erasmus University Rotterdam}{Rotterdam}{Assistant Professor (Tenure Track), Erasmus School of Economics}
+\job{2017-2019}{INSEAD}{Fontainebleau}{Postdoctoral Fellow\newline Marketing Department \& Stone Center for the Study of Wealth Inequality}
+\job{2016-2017}{London School of Economics}{London}{Postdoctoral Fellow\newline Centre for Economic Performance}
+\job{2014-2015}{University of California Berkeley}{Berkeley}{Visiting Scholar\newline Department of Economics}
+
+%% ---------------------------------------------------------------------------
+\section{Published Work}
+\begin{papers}
+  \item \href{https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvae062/7943690}{``Does Inequality Affect the Needs of the Poor?''} (with Eve Colson-Sihra), \textbf{Journal of the European Economic Association}, 2025
+  \item \href{https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02352}{``Do Consumers Respond to Social Movements? Evidence from Gender-Stereotypical Purchases After \#MeToo''} (with David Dubois and Frédéric Godart), \textbf{Management Science}, 2025
+  \item \href{https://www.sciencedirect.com/science/article/pii/S0047272724001105}{``The McMansion Effect: Positional Externalities in U.S. Suburbs''}, \textbf{Journal of Public Economics}, 2024
+  \item \href{https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2023.4766}{``Does Employee Happiness Have an Impact on Productivity?''} (with Jan-Emmanuel De Neve and George Ward), \textbf{Management Science}, 2024
+\end{papers}
+
+%% ---------------------------------------------------------------------------
+\section{Working Papers}
+\subhead{Gender and Consumer Markets:}
+\begin{papers}[resume=wp]
+  \item ``Gender Stereotypes in TV Advertising: Evidence from the Universe of U.S. TV Ads'' (with Martina Pocchiari) (\weblink{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6472639}{SSRN})
+  \item ``Gender Beliefs and Creative Decisions in Advertising: Evidence from a Randomized Experiment'' (with Martina Pocchiari) (\weblink{https://www.socialscienceregistry.org/trials/17849}{Pre-registered RCT})
+  \item ``How Sticky Are Consumption Stereotypes? Evidence from the Meat Gender Gap'' (with Eve Colson-Sihra) (\weblink{https://www.socialscienceregistry.org/trials/11477}{Pre-registered RCT})
+\end{papers}
+\subhead{Customer and Worker Emotions:}
+\begin{papers}[resume=wp]
+  \item ``Emotional Labor or the Value of Emotions: Evidence from Millions of Customer Service Interactions''
+\end{papers}
+\subhead{Consumption, Status and Inequality:}
+\begin{papers}[resume=wp]
+  \item ``Measuring Consumer Visual Interest Using Text and Image Searches'' (with Abhishek Borah and David Dubois) (\weblink{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4294761}{SSRN})
+  \item ``Salient Comparisons for High Earners: Income Rank, Fairness, and Demand for Redistribution'' (with Dylan Glover and Mark Stabile) (\weblink{https://cepr.org/publications/dp16489}{Earlier version: CEPR DP 16489})
+\end{papers}
+
+%% ---------------------------------------------------------------------------
+\section{Book Chapters}
+\cvitem{2019}{United Nations World Happiness Report: \href{https://worldhappiness.report/ed/2019/big-data-and-well-being}{``Big Data and Subjective Wellbeing''} (with Paul Frijters)}
+
+%% ---------------------------------------------------------------------------
+\section{Editorial and Peer-Review Service}
+\cvitem[.6ex]{Editorial}{\textbf{Associate Editor}, Quantitative Marketing and Economics}
+\cvitem[.6ex]{Referee}{\textit{Economics:} American Economic Review, Quarterly Journal of Economics, Review of Economic Studies, Journal of the European Economic Association, American Economic Journal: Applied Economics, Economic Journal, Journal of Public Economics, Journal of Urban Economics, Journal of Economic Behavior and Organization, Economica, Journal of Behavioral and Experimental Economics, The Economics of Transition, Journal of Housing Economics, Journal of Happiness Economics}
+\cvitem{}{\textit{Marketing \& Management:} Management Science, Journal of Marketing Research, Journal of Consumer Research, Marketing Letters}
+
+%% ---------------------------------------------------------------------------
+\section{Workshops \& Special Sessions Organization}
+\subhead{Ongoing Workshops:}
+\begin{cvlist}
+  \item \textbf{EUR-Tilburg Workshop on Digital Markets}: A cross-disciplinary workshop at the intersection of marketing, IS, and economics research through discussant-based presentation. (\weblink{https://sites.google.com/view/workshop-on-digital-markets}{Link})
+  \begin{sublist}
+    \item Co-Organizer since 2023 (with Shrabastee Banerjee, Sebastian Gabel, Dominik Gutt, Murat Tunc and Dainis Zegners)
+  \end{sublist}
+  \item \textbf{IDEA Workshop}: EUR workshop on inclusion, diversity, equity, and accessibility.
+  \begin{sublist}
+    \item Co-Organizer since 2025 (with Johannes Boegershausen and Jasmien Khattab)
+  \end{sublist}
+\end{cvlist}
+\subhead{Special Sessions \& One-Time Events:}
+\begin{cvlist}
+  \item \textbf{2026 Choice Symposium Workshop} on \textit{``Buying, Avoiding, Belonging: Stigma's Hidden Hand in Consumption and Marketplace Dynamics''}
+  \begin{sublist}
+    \item Co-Organized with Chethana Achar (Kellogg School of Management), Avni Shah (University of Toronto) and Joe Gladstone (UCSD)
+  \end{sublist}
+  \item \textbf{``Gender and the Marketplace'' Special Session} at \textit{2025 ISMS Marketing Science Conference}
+  \begin{sublist}
+    \item with Anna Tuchman, Sarah Moshary, Tong Guo, and Ali Goli (\weblink{https://submissions.mirasmart.com/ISMS2025/Itinerary/EventDetail.aspx?evt=13}{Link})
+  \end{sublist}
+  \item \textbf{2024 ``Marketing the Future'' Symposium}: One-and-a-half-day international symposium that brought together academics to explore the future of marketing.
+  \begin{sublist}
+    \item Co-Organized with Stefan Stremersch, Benedict Dellaert, Eric Johnson, Roland Rust, Nuno Camacho, and Ana Scekic (\weblink{https://www.eur.nl/en/ese/events/marketing-future-symposium}{Link})
+  \end{sublist}
+  \item \textbf{``Gender Disparity in Quantitative Marketing'' Special Session} at \textit{2024 EMAC Conference}
+  \begin{sublist}
+    \item Co-Organized with Andreas Bayerl (\weblink{https://emac2024.org/assets/docs/final-programme-0527-v2.pdf}{Link})
+  \end{sublist}
+  \item \textbf{``Marketing and Society'' Special Session} from the Special Interest Group in Quantitative Marketing at \textit{2024 EMAC Conference}
+  \begin{sublist}
+    \item Co-Organized with Iris Steenkamp and Rupali Kaul (\weblink{https://emac2024.org/assets/docs/final-programme-0527-v2.pdf}{Link})
+  \end{sublist}
+\end{cvlist}
+
+%% ---------------------------------------------------------------------------
+\section{Conference Invitations with Paper Presentations}
+\begin{cvlist}
+  \item 2025 Paris School of Economics Workshop in the honor of Richard Easterlin (\weblink{https://www.parisschoolofeconomics.eu/en/events/workshop-in-the-honor-of-richard-easterlin/}{Link})
+  \item 2025 YES Marketing --- Gen2 workshop in Cologne (\weblink{http://gen2.yesmarketing.info/}{Link})
+  \item 2025 Sciences Po Economics Alumni Conference (\weblink{https://www.sciencespo.fr/department-economics/files/Programme_SciencesPo_PhD_in_Economics_Alumni_Conference_2025_v2.pdf}{Link})
+  \item 2025 9th Monash-Paris-Warwick-Zurich-CEPR Text-As-Data Workshop (\weblink{https://cepr.org/system/files/2025-04/9th\%20MPWZ-CEPR\%20Text-as-Data\%20Workshop\%20Programme\%20v4\%20\%281\%29.pdf}{Link})
+  \item 2024 EMAC Conference (\weblink{https://emac2024.org/assets/docs/final-programme-0527-v2.pdf}{Link})
+  \item 2024 WZB Berlin Workshop on Empirical Public Economics: Gender Economics (\weblink{https://www.wzb.eu/de/node/81243}{Link})
+  \item 2024 Digital Economy Workshop Rotterdam (\weblink{https://sites.google.com/view/digitalecon/workshop/rotterdam-2024\#h.be8z84d4inx0}{Link})
+  \item 2023 ISMS Marketing Science Conference, Miami (\weblink{https://www.herbert.miami.edu/faculty-research/business-conferences/isms-marketing-science/program.html}{Link})
+  \item 2023 EUR-Tilburg Workshop on Digital Markets (\weblink{https://sites.google.com/view/wdm2023}{Link})
+  \item 2023 EEA ESEM in Barcelona (\weblink{https://www.eea-esem-congresses.org/node/85657}{Link})
+  \item 2022 China-India Insights Conference, USC Marshall School of Business (\weblink{https://som.yale.edu/sites/default/files/2022-09/China\%20India\%20Insights\%20Conference\%20Agenda_9.27_0.pdf}{Link})
+  \item 2022 Advances in Field Experiments (AFE), The University of Chicago (\weblink{https://economics.uchicago.edu/department/kenneth-c.-griffin-department-of-economics/advances-field-experiments-2022-conference}{Link})
+  \item 2022 ISMS Marketing Science Conference, The University of Chicago
+  \item 2021 Nederlandse Economendag (NED) 2021 Conference, Leiden University, The Hague
+  \item 2021 IAAE Annual Conference, Erasmus University Rotterdam
+  \item 2020 ISQOLS - GLO/EHERO Conference, Erasmus University Rotterdam (webinar)
+  \item 2019 The Future of Brands Conference, Columbia University, New York
+  \item 2019 SJDM Pre-Conference on Economic Inequality (organized by Jon M. Jachimowicz)
+\end{cvlist}
+
+\section{Seminar Invitations}
+\begin{cvlist}
+  \item 06/2026 Vrije Universiteit Amsterdam (\weblink{https://vu.nl/en/stories/clement-bellet-erasmus-university-rotterdam-17-6-2026}{Link})
+  \item 12/2025 FGV EBAPE, Rio de Janeiro
+  \item 05/2024 Paris-Saclay University, AgroParisTech-INRAE PSAE Seminar
+  \item 04/2024 Paris School of Economics
+  \item 11/2023 Paris School of Economics
+  \item 06/2023 Hebrew University in Jerusalem, Economics Department
+  \item 06/2023 Tel Aviv University, Coller School of Business
+  \item 02/2021 London School of Economics
+  \item 10/2020 Rotterdam School of Management
+  \item 12/2019 Workshop on Happiness, Meaning and Society, Erasmus University Rotterdam
+\end{cvlist}
+
+\needspace{8\baselineskip}
+\section{Research Visits}
+\begin{cvlist}
+  \item \textbf{Israel}, June 2023 (2 weeks)
+  \begin{sublist}
+    \item Invited by Hebrew University in Jerusalem
+    \item Seminar Presentations at Hebrew University and Tel Aviv University
+    \item Engaged in discussions with faculty members: Yaniv Dover, Renana Peres, Ori Heffetz, Sarit Weisburd, Adi Shany, Michal Hodor
+  \end{sublist}
+  \item \textbf{United States}, June 2022 (2 weeks)
+  \begin{sublist}
+    \item Visited Boston University and the University of Chicago
+    \item Engaged in discussions with faculty members: Garrett Johnson, Gordon Burtch, Andrey Fradkin, Pradeep Chintagunta, Bradley Shapiro, Anita Rao, Marianne Bertrand
+  \end{sublist}
+\end{cvlist}
+
+%% ---------------------------------------------------------------------------
+\section{Research Awards and Grant Applications}
+\begin{cvlist}
+  \item 2026-2032 \textbf{Dutch National Starter Grant} (\textit{Starterbeurs}), \texteuro 300,000
+  \item Erasmus School of Economics 2025 \textit{Research Excellence Award}
+  \item 2025 PDI Research Grant at the Ramon Llull University
+  \item 2024 Vidi Grant Proposal (Score: 2.9 ``Very Good'')
+  \item 2020 MSCA Grant Proposal (Score: 87.6/100)
+  \item 2020 Veni Grant Proposal
+\end{cvlist}
+
+%% ---------------------------------------------------------------------------
+\section{Teaching}
+\subsection{Erasmus School of Economics}
+\course{2020-present}{Case Studies in Data Science and Marketing Analytics}{\textit{Master in Data Science and Marketing Analytics}, Seminar Course, Lecturer}
+\course{2019-present}{Marketing for Econometrics}{\textit{Bachelor in Econometrics and Operations Research}, Lecture Course (250 students), Lecturer}
+\course{2019-2020}{Marketing Analytics and CRM}{\textit{Master in Marketing}, Seminar Course, Lecturer}
+\vspace{4pt}\subsection{INSEAD}
+\course{2018-2020}{Lecturer in Marketing}{\textit{MBA Programme}, Elective Course (14 sessions)\newline ``Value Creation Through Status and Style in Luxury and Fashion''}
+\vspace{4pt}\subsection{Sciences Po Paris}
+\course{2016-2017}{Lecturer in Microeconomics and Public Economics}{\textit{MPA Programme}, Summer School\newline Scientific director: Prof. Sergei Guriev}
+\course{Fall 2015}{Tutor in Public Economics}{\textit{Graduate}\newline Lecturer: Prof. Mark Stabile}
+\course{Spring 2014}{Assistant Lecturer in Political Economy}{\textit{Sciences Po Exchange Programme}\newline Lecturer: Prof. Sergei Guriev}
+\course{2012-2014}{Assistant Lecturer in Microeconomics}{\textit{Undergraduate}\newline Lecturer: Prof. Etienne Wasmer}
+\course{2012-2014}{Coordinator of the Undergraduate Program in Microeconomics}{\textit{Undergraduate}\newline Lecturer: Prof. Etienne Wasmer}
+
+%% ---------------------------------------------------------------------------
+\section{Impact and Collegial Service}
+\subhead{Collegial Activities}
+\begin{cvlist}
+  \item Organizer of Internal Brown Bag Marketing Seminar (2019-2023)
+  \item Bachelor Honours Research Class (BHRC) internships: 8-month research internships for bachelor-3 students
+  \begin{sublist}
+    \item 2021-22: Vincenzo Albano (master placement: HEC and Ecole Polytechnique)
+    \item 2022-23: Tim Nijhuis (master placement: ETH Zurich)
+    \item 2024-25: Vitor Medeiros Kupidlowsky Fernandes (master placement: RSM)
+  \end{sublist}
+  \item EUR-École polytechnique research internship collaboration
+  \begin{sublist}
+    \item 2023-2024: Raphael Barthes (Columbia University, Palantir Technologies)
+  \end{sublist}
+  \item Tinbergen Institute (TI) and Business Data Science (BDS) master of research internships:
+  \begin{sublist}
+    \item 2022: Zhuoyu Shi
+    \item 2024-2025: Joanne Ren
+  \end{sublist}
+  \item Multiple research talks in brown bag seminars at ESE (marketing unit and economics department) and RSM (marketing group) and frequent attendee to the ERIM seminar series, ESE Research on Mondays (RoM) seminar series, and Micro seminar series
+  \item \textit{EUR Pride in Progress Symposium} (\weblink{https://www.eur.nl/en/news/pride-progress-symposium-celebrating-diversity-queer-discourses}{Link})
+  \item \textit{EUR Studium Generale}, ``How do Social Movements Shape Consumption?'' (15' mini-lecture) (\weblink{https://www.youtube.com/watch?v=PAbl42CmCxw}{Link})
+  \item ESE Dutch Lessons Program Participant (2024-2025)
+\end{cvlist}
+
+\subhead{Media Coverage}
+\begin{cvlist}
+  \item \textit{The Washington Post}, ``Smaller houses, happier lives'' (\weblink{https://www.washingtonpost.com/climate-environment/2026/01/06/smaller-houses-happier-lives/}{Link})
+  \item \textit{Het Algemeen Dagblad (AD)}, ``Mannen worden in reclames vaker in hokjes geduwd, want genderdebat richt zich vooral op vrouwen'' (\weblink{https://www.ad.nl/buitenland/mannen-worden-in-reclames-vaker-in-hokjes-geduwd-want-genderdebat-richt-zich-vooral-op-vrouwen~a25b8ffc/}{Link})
+  \item \textit{The Economist}, ``Whistle while you work'' (\weblink{https://www.economist.com/business/2019/10/27/whistle-while-you-work}{Link})
+  \item \textit{Forbes}, ``Finally, proof that happiness does make us work better'' (\weblink{https://www.forbes.com/sites/lindsaykohler/2023/11/28/finally-proof-that-happiness-does-make-us-work-better/}{Link})
+  \item \textit{The Times}, ``American homeowners find size isn't necessarily everything'' (\weblink{https://www.thetimes.co.uk/article/american-homeowners-find-size-isn-t-necessarily-everything-9j37lf03c}{Link})
+  \item \textit{The Atlantic}, ``Are McMansions making people any happier?'' (\weblink{https://www.theatlantic.com/family/archive/2019/06/big-houses-american-happy/591433/}{Link})
+  \item \textit{VoxDev}, ``Inequality redefines basic needs, undermining nutrition and poverty goals'' (\weblink{https://voxdev.org/topic/health/inequality-redefines-basic-needs-undermining-nutrition-and-poverty-goals}{Link})
+  \item \textit{Fashion Network}, ``David Dubois (INSEAD) : \#MeToo a produit un choc, mais avec un effet limité dans le temps'' (\weblink{https://fr.fashionnetwork.com/news/David-dubois-insead-metoo-a-produit-un-choc-mais-avec-un-effet-limite-dans-le-temps-,1655582.html}{Link})
+  \item \textit{Le Monde Magazine}, ``Le toast à l'avocat, un en-cas qui pourrait coûter cher'' (\weblink{http://www.lemonde.fr/m-gastronomie/article/2017/08/18/le-toast-a-l-avocat-un-en-cas-qui-pourrait-couter-cher_5173855_4497540.html}{Link})
+  \item \textit{Newsweek}, ``Big houses in the US are back (and there's a growing housing bubble)'' (\weblink{http://www.newsweek.com/big-houses-us-are-back-and-theres-growing-housing-bubble-631568}{Link})
+\end{cvlist}
+
+\subhead{Op-Eds and Reviews}
+\begin{cvlist}
+  \item \textit{INSEAD Knowledge}, ``How \#MeToo and other social movements sway consumers'' (\weblink{https://knowledge.insead.edu/marketing/how-metoo-and-other-social-movements-sway-consumers}{Link})
+  \item \textit{EUR Op-Eds}
+  \begin{sublist}
+    \item ``Beyond survival: how economic inequality reshapes consumption choices'' (Feb 2025)
+    \item ``Bigger isn't always better: The hidden costs of oversized homes'' (Oct 2024) (\weblink{https://www.eur.nl/en/ese/news/bigger-isnt-always-better-hidden-costs-oversized-homes}{Link})
+    \item ``Does Inequality Affect the Way We Spend?'' (Oct 2020) (\weblink{https://www.eur.nl/en/ese/news/does-inequality-affect-way-we-spend}{Link})
+  \end{sublist}
+  \item \textit{HappinessBureau}, ``Happiness increases productivity'' (Jan 2020) (\weblink{https://hpbbnews.com/2020/01/16/happiness-increases-productivity/}{Link})
+  \item \textit{LSE Business Review}
+  \begin{sublist}
+    \item ``What research tells us about the avocado toast controversy'' (May 2017) (\weblink{http://blogs.lse.ac.uk/businessreview/2017/05/22/what-research-tells-us-about-the-avocado-toast-controversy/}{Link})
+    \item ``Keeping up with the Joneses: Superstar houses and the US mortgage frenzy'' (March 2017) (\weblink{http://blogs.lse.ac.uk/businessreview/2017/03/17/keeping-up-with-the-joneses-superstar-houses-and-the-us-mortgage-frenzy/}{Link})
+  \end{sublist}
+\end{cvlist}
+
+%% ---------------------------------------------------------------------------
+\section{Education}
+\job{2012-2017}{Sciences Po}{\textit{Department of Economics}, Paris, PhD in Economics}{Thesis: ``Inequality, Social Preferences and Consumer Behavior'' (March 31, 2017)}
+\job{2015-2016}{GENES-CREST Doctoral Grant}{Paris}{INSEE Macroeconomics Lab}
+\job{2010-2012}{Ecole Polytechnique \& ENSAE}{\textit{Joint Program in Economics}, Paris}{Joint master degree in Economics (PhD Track)\newline Best Master Thesis 2012}
+\job{2009-2010}{Columbia University in the City of New York}{New York}{Visiting Student}
+\job{2007-2010}{Sciences Po}{\textit{Collège Universitaire}, Paris}{B.A. in Sciences \& Social Sciences, Graduated with highest honors (top 2\%)}
+
+%% ---------------------------------------------------------------------------
+\section{Non-Academic Experience}
+\subsection{World Bank, Washington DC}
+\cvitem{04-11/2011}{\textbf{Research Assistant (STT) of Dr. Andreas Kopp, Lead Transport Economist}\newline
+  Worked on the Turkey Public Expenditure Review (PER) and transport demand discrete continuous choice model}
+
+\end{document}
